@@ -1,9 +1,7 @@
 <?php
  
-class Persona {
-    public $id;
+class Rector {
     public $nombre;
     public $apellido;
-    public $edad;
 }
  
